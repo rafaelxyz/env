@@ -53,7 +53,7 @@
             {
               "software_function": {
                 "open_application": {
-                  "bundle_identifier": "com.todesktop.230313mzl4w4u92"
+                  "bundle_identifier": "com.anthropic.claudefordesktop"
                 }
               }
             }
@@ -125,7 +125,7 @@
             {
               "software_function": {
                 "open_application": {
-                  "bundle_identifier": "io.beekeeperstudio.desktop"
+                  "bundle_identifier": "org.jkiss.dbeaver.core.product"
                 }
               }
             }

@@ -13,3 +13,8 @@ on   = [ "g", "o" ]
 run  = "cd ~/Documents"
 desc = "Go to Documents"
 
+[[mgr.prepend_keymap]]
+on   = [ "g", "b" ]
+run  = "cd ~/.local/bin/"
+desc = "Go to .local bin"
+
